@@ -131,3 +131,12 @@ eval "$(atuin init zsh)"
 #colorscheme
 export LS_COLORS="$(vivid generate molokai)"
 
+#secrets vault
+secrets-open(){
+  hdiutil attach ~/Secrets.sparsebundle && cd /Volumes/Secrets
+}
+
+secrets-lock(){
+  cd ~ && hdiutil detach /Volumes/Secrets
+}
+

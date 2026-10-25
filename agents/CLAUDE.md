@@ -157,6 +157,14 @@ Prefer terminal-first workflows whenever possible.
 
 ---
 
+## Instruction Precedence
+
+- This file defines my global development preferences.
+- Skills and other supplementary instructions should complement these preferences, not contradict them.
+- If a skill's instructions conflict with this file, follow this file unless I explicitly authorize an exception.
+
+---
+
 ## Context About Me
 
 - I am a recent Computer Science graduate and am currently a junior-level Software Developer (SDE-1)
