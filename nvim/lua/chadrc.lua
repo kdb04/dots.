@@ -13,4 +13,10 @@ M.nvdash = {
 M.plugins = "custom.plugins"
 M.hl_override = require "custom.highlights"
 
+M.ui = {
+  statusline = {
+    enabled = false,
+  },
+}
+
 return M

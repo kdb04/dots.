@@ -13,7 +13,6 @@ return {
     event = "InsertEnter",
     config = true,
   },
-
   {
     "stevearc/conform.nvim",
     -- event = 'BufWritePre', -- uncomment for format on save
@@ -142,5 +141,52 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
     branch  = "main",
+  },
+  {
+    "folke/noice.nvim",
+    event = "VeryLazy",
+    opts = {
+      messages = {
+        view = "popup",
+        view_error = "popup",
+        view_warn = "popup",
+      },
+      presets = {
+        command_palette = true,
+        long_message_to_split = true,
+      },
+    },
+    dependencies = {
+      "MunifTanjim/nui.nvim",
+    },
+  },
+  {
+    "nvim-lualine/lualine.nvim",
+    event = "VeryLazy",
+    dependencies = {
+      "nvim-tree/nvim-web-devicons",
+    },
+    opts = {
+      options = {
+        theme = "auto",
+        globalstatus = true,
+        component_separators = "",
+        section_separators = {
+          left = "",
+          right = "",
+        },
+      },
+      sections = {
+        lualine_a = { "mode" },
+        lualine_b = { "branch", "diff", "diagnostics" },
+        lualine_c = {
+          { "filetype", icon_only = true, separator = "", padding = { left = 1, right = 0 } },
+          { "filename", path = 1 },
+        },
+        lualine_x = {},
+        lualine_y = { "progress" },
+        lualine_z = { "location" },
+      },
+    },
   },
 }

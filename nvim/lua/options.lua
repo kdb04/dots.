@@ -1,5 +1,11 @@
 require "nvchad.options"
 
+
+
+vim.diagnostic.config({
+  severity_sort = true,
+})
+
 vim.api.nvim_create_autocmd("LspAttach", {
   callback = function(args)
     vim.keymap.set("n", "K", function()
