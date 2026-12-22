@@ -75,6 +75,8 @@ alias tsc="tsc --noEmitOnError"
 alias monitor='bash -n "$HOME/dots./scripts/sysdash.sh" && bash "$HOME/dots./scripts/sysdash.sh"'
 alias devcheck='bash -n "$HOME/dots./scripts/devcheck.sh" && bash "$HOME/dots./scripts/devcheck.sh"'
 
+alias homeserver='kitty +kitten ssh -i ~/.ssh/id_ed25519_homeserver -o IdentitiesOnly=yes kdb@homeserver'
+
 #sql
 alias sql='mysql --system-command=ON -u root -p'
 
@@ -95,6 +97,10 @@ alias tree='eza --tree --icons'
 
 #yazi
 alias files='yazi'
+
+#gcc
+alias gcc='gcc-16'
+alias g++='g++-16'
 
 #fzf
 export FZF_DEFAULT_OPTS="\
